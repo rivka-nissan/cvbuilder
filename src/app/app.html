@@ -1,0 +1,9 @@
+<div class="layout">
+  <div class="forms">
+    <app-personal-form (personalChange)="onPersonalChange($event)" />
+    <app-education-form (educationChange)="onEducationChange($event)" />
+  </div>
+  <div class="preview">
+    <app-cv-preview [personal]="personal()" [educations]="educations()" />
+  </div>
+</div>
